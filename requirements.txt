@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Everything needed to run the tests and the examples from a checkout.
+# To use the library in another project: pip install .   (see pyproject.toml)
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+hmmlearn>=0.3.0
+matplotlib>=3.7.0
+pytest>=7.0.0
+yfinance>=0.2.40  # optional: only needed for fetch_returns()
